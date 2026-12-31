@@ -8,7 +8,7 @@
 ## 🔗 Connect With Me
 
 <div align="center">
-  <a href="https://ppedrodevportfolio.vercel.app/">
+  <a href="https://ppedro20.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/ppedro20">
